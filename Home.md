@@ -1,4 +1,4 @@
-Welcome to the Goproxy China wiki, a collection of information about this framework.
+Welcome to the Goproxy China wiki, a collection of information about Goproxy China.
 
 This wiki is open to editing by any member of the Goproxy China community with a GitHub account.
 
